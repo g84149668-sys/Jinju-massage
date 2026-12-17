@@ -16,7 +16,7 @@ darling-site/
 
 ## 사이트 주소
 
-현재 주소는 **https://g84149668-sys.github.io/jinju-massage/** 입니다. 주소를 바꿀 때는 아래 **6곳**을 한 번에 바꿔 주세요.
+현재 주소는 **https://g84149668-sys.github.io/Jinju-massage/** 입니다. 주소를 바꿀 때는 아래 **6곳**을 한 번에 바꿔 주세요.
 
 | 파일 | 위치 |
 |---|---|

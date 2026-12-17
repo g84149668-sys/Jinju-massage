@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0f0f12">
 
-<link rel="canonical" href="https://g84149668-sys.github.io/jinju-massage/">
+<link rel="canonical" href="https://g84149668-sys.github.io/Jinju-massage/">
 
 <title>진주 출장마사지 홈타이 | 진주·사천 출장안마 24시 연중무휴 010-6577-3338</title>
 <meta name="description" content="진주 출장마사지 홈타이. 진주 전지역과 사천 전지역, 경남 인근을 24시간 연중무휴로 방문하는 출장안마·홈타이입니다. 상대동·충무공동(혁신도시)·평거동·신안동·초전동·칠암동·가좌동·호탄동 등 동네별 방문 안내와 타이 60분 60,000원부터 코스·가격을 확인하세요. 예약 문의 010-6577-3338.">
@@ -23,9 +23,9 @@
 <meta property="og:site_name" content="진주 출장마사지 홈타이">
 <meta property="og:title" content="진주 출장마사지 홈타이 | 진주·사천 출장안마 24시 연중무휴 010-6577-3338">
 <meta property="og:description" content="진주·사천·경남 인근 24시간 연중무휴 출장마사지·홈타이. 타이 60분 60,000원부터, 아로마·크림·이벤트·하체집중케어. 상대동·충무공동·혁신도시·평거동·신안동·초전동 등 진주 전지역과 사천 전지역 방문. 자택·호텔·오피스텔·원룸 빠른 배정. 전화 010-6577-3338.">
-<meta property="og:url" content="https://g84149668-sys.github.io/jinju-massage/">
+<meta property="og:url" content="https://g84149668-sys.github.io/Jinju-massage/">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:image" content="https://g84149668-sys.github.io/jinju-massage/assets/og-image.png">
+<meta property="og:image" content="https://g84149668-sys.github.io/Jinju-massage/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="진주 출장마사지 홈타이 - 24시간 연중무휴 진주·사천·경남 출장마사지">
@@ -34,7 +34,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="진주 출장마사지 홈타이 | 진주·사천 출장안마 24시 연중무휴">
 <meta name="twitter:description" content="진주·사천·경남 인근 24시간 연중무휴 출장마사지·홈타이. 타이 60분 60,000원부터. 자택·호텔·오피스텔·원룸 빠른 배정. 전화 010-6577-3338.">
-<meta name="twitter:image" content="https://g84149668-sys.github.io/jinju-massage/assets/og-image.png">
+<meta name="twitter:image" content="https://g84149668-sys.github.io/Jinju-massage/assets/og-image.png">
 
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f0f12'/%3E%3Ctext x='32' y='44' font-family='sans-serif' font-size='32' font-weight='700' fill='%23d4af6a' text-anchor='middle'%3E%ED%99%88%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
@@ -52,6 +52,16 @@
     --muted:#a8a49b;
     --line:rgba(212,175,106,.22);
     --line-soft:rgba(255,255,255,.08);
+    /* 포인트 컬러 */
+    --mint:#7ee7c0;
+    --mint-deep:#0f8f6f;
+    --rose:#ff9ab0;
+    --rose-deep:#c2415c;
+    --coral:#ff8f9e;
+    --amber:#ffc266;
+    --amber-deep:#a06000;
+    --blue:#9bc1ff;
+    --blue-deep:#2c62c9;
     --radius:18px;
     --bar-h:76px;
   }
@@ -75,10 +85,17 @@
   .skip{position:absolute;left:-9999px;top:0;background:var(--gold);color:#17130a;padding:10px 16px;z-index:100;border-radius:0 0 10px 0}
   .skip:focus{left:0}
 
+  /* ── 인라인 강조 ── */
+  .hl-mint{color:var(--mint);font-weight:700}
+  .hl-rose{color:var(--rose);font-weight:700}
+  .hl-amber{color:var(--amber);font-weight:800}
+  .hl-blue{color:var(--blue);font-weight:700}
+  .hl-coral{color:var(--coral);font-weight:800}
+
   /* ── 상단 고정 바 ── */
   .hdr{
     position:sticky;top:0;z-index:50;
-    background:rgba(15,15,18,.88);
+    background:rgba(15,15,18,.92);
     backdrop-filter:blur(12px);
     -webkit-backdrop-filter:blur(12px);
     border-bottom:1px solid var(--line-soft);
@@ -88,19 +105,19 @@
   .brand:hover{text-decoration:none}
   .brand-mark{
     width:36px;height:36px;flex:0 0 36px;border-radius:10px;
-    background:linear-gradient(140deg,#e7cc92,#b08b45);
+    background:linear-gradient(140deg,#ffd9a8,#c19a52 55%,#8a5f2a);
     color:#17130a;font-weight:800;display:grid;place-items:center;font-size:16px;
   }
   .brand-txt{display:flex;flex-direction:column;line-height:1.22;min-width:0}
-  .brand-name{font-weight:800;font-size:14.5px;letter-spacing:-.02em;white-space:nowrap}
-  .brand-sub{font-size:10.5px;color:var(--muted);letter-spacing:0;white-space:nowrap}
-  .hdr-nav{display:none;gap:18px;font-size:14px;color:var(--muted)}
+  .brand-name{font-weight:800;font-size:15px;letter-spacing:-.02em;white-space:nowrap}
+  .brand-sub{font-size:10.5px;color:var(--mint);letter-spacing:0;white-space:nowrap;font-weight:600}
+  .hdr-nav{display:none;gap:16px;font-size:14px;color:var(--muted)}
   .hdr-nav a{color:var(--muted)}
-  .hdr-nav a:hover{color:var(--gold-soft);text-decoration:none}
+  .hdr-nav a:hover{color:var(--mint);text-decoration:none}
   .hdr-call{
     display:inline-flex;align-items:center;gap:6px;white-space:nowrap;
-    background:linear-gradient(140deg,#e7cc92,#c19a52);color:#17130a;
-    font-weight:800;font-size:13.5px;padding:9px 13px;border-radius:999px;
+    background:linear-gradient(140deg,#ffe0ae,#f4a4ac 60%,#e4738a);color:#211009;
+    font-weight:800;font-size:14px;padding:9px 13px;border-radius:999px;
     font-variant-numeric:tabular-nums;
   }
   .hdr-call:hover{text-decoration:none;filter:brightness(1.05)}
@@ -111,201 +128,293 @@
     position:relative;overflow:hidden;
     padding:40px 0 38px;
     background:
-      radial-gradient(900px 420px at 80% -10%,rgba(212,175,106,.20),transparent 70%),
-      radial-gradient(700px 380px at 0% 10%,rgba(212,175,106,.08),transparent 70%),
+      radial-gradient(900px 420px at 84% -12%,rgba(255,143,158,.18),transparent 70%),
+      radial-gradient(760px 400px at -6% 6%,rgba(126,231,192,.14),transparent 70%),
+      radial-gradient(600px 320px at 50% 110%,rgba(155,193,255,.10),transparent 70%),
       linear-gradient(180deg,#13141a,#0f0f12);
     border-bottom:1px solid var(--line-soft);
   }
   .hero::after{
-    content:"";position:absolute;inset:auto 0 0 0;height:1px;
-    background:linear-gradient(90deg,transparent,var(--line),transparent);
+    content:"";position:absolute;inset:auto 0 0 0;height:2px;
+    background:linear-gradient(90deg,var(--mint),var(--amber),var(--coral),var(--blue));
+    opacity:.7;
   }
   .eyebrow{
     display:inline-flex;align-items:center;gap:8px;
-    font-size:12px;letter-spacing:.12em;color:var(--gold);
-    border:1px solid var(--line);border-radius:999px;padding:6px 13px;
-    background:rgba(212,175,106,.06);margin-bottom:16px;
+    font-size:12px;letter-spacing:.1em;color:var(--mint);
+    border:1px solid rgba(126,231,192,.34);border-radius:999px;padding:6px 13px;
+    background:rgba(126,231,192,.08);margin-bottom:16px;font-weight:700;
   }
   .hero h1{
     margin:0 0 14px;
-    font-size:clamp(1.7rem,6vw,2.95rem);
-    line-height:1.26;letter-spacing:-.035em;font-weight:800;
+    font-size:clamp(2rem,7.6vw,3.5rem);
+    line-height:1.2;letter-spacing:-.042em;font-weight:800;
   }
   .hero h1 .gold{
-    background:linear-gradient(120deg,#f3e2b8,#d4af6a 60%,#b8934d);
+    background:linear-gradient(120deg,#f7e6bd,#e0b96f 45%,#ff9ab0 100%);
     -webkit-background-clip:text;background-clip:text;color:transparent;
   }
   .hero p.lead{
-    margin:0 0 20px;max-width:62ch;color:#cfcbc2;font-size:clamp(.94rem,2.6vw,1.03rem);
+    margin:0 0 20px;max-width:62ch;color:#d3cfc6;
+    font-size:clamp(1rem,2.9vw,1.12rem);line-height:1.8;
   }
-  .hero p.lead b{color:var(--gold-soft);font-weight:700}
+  .hero p.lead b{color:var(--amber);font-weight:800}
   .badges{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px;padding:0;list-style:none}
   .badges li{
-    font-size:12.5px;color:var(--gold-soft);border:1px solid var(--line);
-    background:rgba(212,175,106,.07);border-radius:999px;padding:6px 12px;
+    font-size:12.5px;font-weight:700;border-radius:999px;padding:6px 12px;
+    border:1px solid rgba(255,255,255,.12);color:#dcd7ce;background:rgba(255,255,255,.05);
   }
+  .badges li:nth-child(6n+1){color:var(--mint);border-color:rgba(126,231,192,.36);background:rgba(126,231,192,.09)}
+  .badges li:nth-child(6n+2){color:var(--coral);border-color:rgba(255,143,158,.36);background:rgba(255,143,158,.09)}
+  .badges li:nth-child(6n+3){color:var(--blue);border-color:rgba(155,193,255,.36);background:rgba(155,193,255,.09)}
+  .badges li:nth-child(6n+4){color:var(--amber);border-color:rgba(255,194,102,.36);background:rgba(255,194,102,.09)}
+  .badges li:nth-child(6n+5){color:var(--rose);border-color:rgba(255,154,176,.36);background:rgba(255,154,176,.09)}
+  .badges li:nth-child(6n+6){color:var(--gold-soft);border-color:var(--line);background:rgba(212,175,106,.09)}
   .cta-row{display:flex;flex-wrap:wrap;gap:10px}
   .btn{
     display:inline-flex;align-items:center;justify-content:center;gap:9px;
-    font-weight:700;font-size:15.5px;padding:14px 22px;border-radius:14px;
+    font-weight:800;font-size:16px;padding:14px 22px;border-radius:14px;
     border:1px solid transparent;transition:transform .15s ease,filter .15s ease;
     min-height:52px;
   }
   .btn:hover{text-decoration:none;transform:translateY(-1px)}
-  .btn-primary{background:linear-gradient(140deg,#efd7a3,#cfa963);color:#17130a;box-shadow:0 10px 26px rgba(212,175,106,.18)}
-  .btn-ghost{background:rgba(255,255,255,.04);color:var(--text);border-color:var(--line)}
-  .btn .num{font-variant-numeric:tabular-nums;letter-spacing:.01em}
-  .hero-note{margin:16px 0 0;font-size:13px;color:var(--muted)}
+  .btn-primary{background:linear-gradient(140deg,#ffd9a8,#f2a2ab 62%,#df6d86);color:#211009;box-shadow:0 10px 26px rgba(255,143,158,.20)}
+  .btn-ghost{background:rgba(255,255,255,.04);color:var(--text);border-color:rgba(126,231,192,.34)}
+  .btn-ghost:hover{color:var(--mint)}
+  .btn .num{font-variant-numeric:tabular-nums;letter-spacing:.01em;font-weight:800}
+  .hero-note{margin:16px 0 0;font-size:13.5px;color:var(--muted)}
+  .hero-note b{color:var(--mint)}
 
   /* ── 예약 문의 스트립 ── */
   .contact-strip{
-    padding:22px 0;
-    background:linear-gradient(180deg,#15161c,#12131a);
+    padding:24px 0;
+    background:
+      radial-gradient(600px 200px at 100% 0%,rgba(255,143,158,.12),transparent 70%),
+      linear-gradient(180deg,#17181f,#12131a);
     border-bottom:1px solid var(--line-soft);
   }
   .contact-in{display:flex;flex-direction:column;gap:14px}
-  .contact-k{display:block;font-size:11.5px;letter-spacing:.16em;color:var(--gold);margin-bottom:6px;font-weight:700}
+  .contact-k{display:block;font-size:12px;letter-spacing:.16em;color:var(--amber);margin-bottom:7px;font-weight:800}
   .contact-tel{
-    margin:0;font-size:clamp(1.45rem,6.4vw,2rem);font-weight:800;letter-spacing:-.02em;
-    font-variant-numeric:tabular-nums;color:var(--text);line-height:1.2;
+    margin:0;font-size:clamp(1.8rem,8.4vw,2.7rem);font-weight:800;letter-spacing:-.03em;
+    font-variant-numeric:tabular-nums;line-height:1.15;
+    background:linear-gradient(100deg,#ffe2b8,#ff9ab0 58%,#ff7f92);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
   }
-  .contact-meta{margin:5px 0 0;font-size:13px;color:var(--muted)}
+  .contact-meta{margin:7px 0 0;font-size:13.5px;color:var(--muted)}
+  .contact-meta b{color:var(--mint)}
 
   /* ── 섹션 공통 ── */
   section{padding:50px 0}
   .sec-head{margin:0 0 24px}
   .sec-label{
-    display:block;font-size:12px;letter-spacing:.16em;color:var(--gold);
-    margin-bottom:10px;font-weight:600;
+    display:block;font-size:12px;letter-spacing:.18em;
+    margin-bottom:10px;font-weight:800;
   }
+  .label-gold{color:var(--gold)}
+  .label-mint{color:var(--mint)}
+  .label-rose{color:var(--rose)}
+  .label-amber{color:var(--amber)}
+  .label-blue{color:var(--blue)}
   .sec-head h2{
-    margin:0 0 10px;font-size:clamp(1.32rem,4.4vw,1.9rem);
-    line-height:1.32;letter-spacing:-.03em;font-weight:800;
+    margin:0 0 12px;font-size:clamp(1.5rem,5.2vw,2.25rem);
+    line-height:1.28;letter-spacing:-.035em;font-weight:800;
   }
-  .sec-head p{margin:0;color:var(--muted);font-size:14.5px;max-width:66ch}
+  .sec-head p{margin:0;color:var(--muted);font-size:15px;max-width:66ch}
 
   /* ── 본문 프로즈 ── */
   .prose{max-width:74ch}
-  .prose p{margin:0 0 15px;color:#c9c4ba;font-size:15px;line-height:1.88}
+  .prose p{margin:0 0 16px;color:#cbc6bc;font-size:15.5px;line-height:1.9}
   .prose p:last-child{margin-bottom:0}
-  .prose strong{color:var(--gold-soft);font-weight:700}
-  .prose .tel{color:var(--gold-soft);font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums}
-  .prose h3{margin:26px 0 10px;font-size:1.02rem;font-weight:800;letter-spacing:-.02em;color:var(--text)}
+  .prose strong{color:var(--gold-soft);font-weight:800}
+  .prose .tel{color:var(--coral);font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums;font-size:1.06em}
+  .prose h3{
+    margin:30px 0 12px;font-size:clamp(1.08rem,3.6vw,1.34rem);
+    font-weight:800;letter-spacing:-.025em;color:var(--mint);line-height:1.35;
+  }
   .prose h3:first-child{margin-top:0}
   .callout{
-    margin:20px 0 0;padding:16px 18px;background:rgba(212,175,106,.06);
-    border:1px solid var(--line);border-radius:14px;font-size:14.5px;color:#d8d3c8;line-height:1.8;
+    margin:22px 0 0;padding:16px 18px;
+    background:linear-gradient(180deg,rgba(255,143,158,.09),rgba(212,175,106,.05));
+    border:1px solid rgba(255,143,158,.28);border-left:3px solid var(--coral);
+    border-radius:14px;font-size:15px;color:#e2ddd3;line-height:1.8;
   }
-  .callout b{color:var(--gold-soft)}
-  .callout a{font-weight:800}
+  .callout b{color:var(--coral);font-weight:800}
+  .callout a{font-weight:800;color:var(--amber)}
+  .callout a:hover{color:var(--coral)}
 
   /* ── 특징 ── */
   .features{display:grid;gap:12px;grid-template-columns:1fr}
   .feat{
+    position:relative;overflow:hidden;
     background:linear-gradient(180deg,var(--card-2),var(--card));
-    border:1px solid var(--line-soft);border-radius:var(--radius);padding:20px;
+    border:1px solid var(--line-soft);border-radius:var(--radius);padding:20px 20px 20px 22px;
   }
+  .feat::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--gold)}
+  .feat:nth-child(1)::before{background:var(--mint)}
+  .feat:nth-child(2)::before{background:var(--blue)}
+  .feat:nth-child(3)::before{background:var(--amber)}
+  .feat:nth-child(4)::before{background:var(--rose)}
   .feat .ico{
-    width:38px;height:38px;border-radius:11px;display:grid;place-items:center;
-    background:rgba(212,175,106,.12);border:1px solid var(--line);
-    color:var(--gold-soft);font-size:15px;font-weight:800;margin-bottom:12px;
+    width:40px;height:40px;border-radius:11px;display:grid;place-items:center;
+    font-size:16px;font-weight:800;margin-bottom:12px;
+    background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:var(--gold-soft);
   }
-  .feat h3{margin:0 0 6px;font-size:16px;font-weight:700;letter-spacing:-.01em}
-  .feat p{margin:0;font-size:14px;color:var(--muted);line-height:1.68}
+  .feat:nth-child(1) .ico{color:var(--mint);background:rgba(126,231,192,.12);border-color:rgba(126,231,192,.3)}
+  .feat:nth-child(2) .ico{color:var(--blue);background:rgba(155,193,255,.12);border-color:rgba(155,193,255,.3)}
+  .feat:nth-child(3) .ico{color:var(--amber);background:rgba(255,194,102,.12);border-color:rgba(255,194,102,.3)}
+  .feat:nth-child(4) .ico{color:var(--rose);background:rgba(255,154,176,.12);border-color:rgba(255,154,176,.3)}
+  .feat h3{margin:0 0 7px;font-size:17px;font-weight:800;letter-spacing:-.015em}
+  .feat p{margin:0;font-size:14.5px;color:var(--muted);line-height:1.72}
 
   /* ── 코스·가격 카드 ── */
   .progs{display:grid;gap:14px;grid-template-columns:1fr}
   .prog{
-    position:relative;display:flex;flex-direction:column;
-    background:linear-gradient(180deg,#f8f4ec 0%,#efe8da 100%);
-    color:#1b1710;border-radius:var(--radius);padding:22px;
-    border:1px solid rgba(212,175,106,.35);
+    position:relative;display:flex;flex-direction:column;overflow:hidden;
+    background:linear-gradient(180deg,#fbf8f1 0%,#eee6d6 100%);
+    color:#1b1710;border-radius:var(--radius);padding:24px 22px 22px;
+    border:1px solid rgba(27,23,16,.10);
     box-shadow:0 10px 30px rgba(0,0,0,.35);
   }
-  .prog.featured{border-color:#c9a25a;box-shadow:0 12px 34px rgba(212,175,106,.18)}
+  .prog::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:var(--gold)}
+  .prog-thai::before{background:linear-gradient(90deg,#12a37e,#7ee7c0)}
+  .prog-aroma::before{background:linear-gradient(90deg,#c2415c,#ff9ab0)}
+  .prog-cream::before{background:linear-gradient(90deg,#a06000,#ffc266)}
+  .prog-event::before{background:linear-gradient(90deg,#2c62c9,#9bc1ff)}
+  .prog-leg::before{background:linear-gradient(90deg,#7b3fa0,#c9a0ff)}
+  .prog.featured{box-shadow:0 14px 36px rgba(44,98,201,.16)}
   .prog .kicker{
-    font-size:10.5px;letter-spacing:.16em;color:#8a6a2c;font-weight:800;margin-bottom:8px;
-    display:flex;align-items:center;gap:8px;
+    font-size:11px;letter-spacing:.16em;font-weight:800;margin-bottom:9px;
+    display:flex;align-items:center;gap:8px;color:var(--amber-deep);
   }
+  .prog-thai .kicker{color:var(--mint-deep)}
+  .prog-aroma .kicker{color:var(--rose-deep)}
+  .prog-cream .kicker{color:var(--amber-deep)}
+  .prog-event .kicker{color:var(--blue-deep)}
+  .prog-leg .kicker{color:#6b3a92}
   .prog .kicker .tag{
-    letter-spacing:0;font-size:10.5px;background:#1b1710;color:#f6e8c8;
-    border-radius:999px;padding:2px 8px;font-weight:700;
+    letter-spacing:0;font-size:11px;background:linear-gradient(120deg,#2c62c9,#5b8ce0);
+    color:#fff;border-radius:999px;padding:3px 9px;font-weight:800;
   }
-  .prog h3{margin:0 0 6px;font-size:1.18rem;letter-spacing:-.02em;font-weight:800}
-  .prog h3 .en{display:block;font-size:11px;font-weight:700;color:#8a6a2c;letter-spacing:.1em;margin-top:3px}
-  .prog .desc{margin:0 0 14px;font-size:13.5px;color:#4a4237;line-height:1.62}
+  .prog h3{margin:0 0 6px;font-size:1.34rem;letter-spacing:-.03em;font-weight:800;line-height:1.3}
+  .prog h3 .en{display:block;font-size:11px;font-weight:800;color:#8a6a2c;letter-spacing:.14em;margin-top:4px}
+  .prog .desc{margin:0 0 14px;font-size:14px;color:#4a4237;line-height:1.66}
   .prices{margin:0;padding:0;border-top:1px solid rgba(27,23,16,.14)}
   .prow{
     display:flex;align-items:baseline;justify-content:space-between;gap:12px;
-    padding:9px 0;border-bottom:1px solid rgba(27,23,16,.10);
+    padding:10px 0;border-bottom:1px dashed rgba(27,23,16,.16);
   }
   .prow:last-child{border-bottom:none;padding-bottom:2px}
-  .prow .t{font-size:13px;color:#5f5646;line-height:1.4}
-  .prow .p{font-size:15px;font-weight:800;color:#1b1710;white-space:nowrap;font-variant-numeric:tabular-nums}
+  .prow .t{font-size:13.5px;color:#5f5646;line-height:1.4;font-weight:600}
+  .prow .p{font-size:18px;font-weight:800;color:#8a2b3f;white-space:nowrap;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+  .prog-cream .prow .p{color:#8a5200}
+  .prog-thai .prow .p{color:#0b6f57}
+  .prog-event .prow .p{color:#1f4fa8}
+  .prog-leg .prow .p{color:#5c2f80}
   .prog .book{
-    margin-top:14px;display:inline-flex;align-items:center;justify-content:center;gap:7px;
-    min-height:44px;border-radius:12px;background:#1b1710;color:#f6e8c8;
-    font-size:14px;font-weight:800;text-decoration:none;
+    margin-top:16px;display:inline-flex;align-items:center;justify-content:center;gap:7px;
+    min-height:46px;border-radius:12px;background:#1b1710;color:#ffe6c8;
+    font-size:14.5px;font-weight:800;text-decoration:none;font-variant-numeric:tabular-nums;
   }
-  .prog .book:hover{text-decoration:none;background:#2a2318}
-  .prog-note{margin:16px 0 0;font-size:13px;color:var(--muted);line-height:1.7}
-  .prog-note strong{color:var(--gold-soft);font-weight:700}
+  .prog .book:hover{text-decoration:none;background:#2a2318;color:var(--amber)}
+  .prog-note{margin:18px 0 0;font-size:13.5px;color:var(--muted);line-height:1.75}
+  .prog-note strong{color:var(--amber);font-weight:800}
 
   /* ── 코스 상세 ── */
-  .course-notes{display:grid;gap:12px;margin-top:26px}
-  .cnote{background:var(--card);border:1px solid var(--line-soft);border-radius:var(--radius);padding:20px}
-  .cnote h3{margin:0 0 10px;font-size:16px;font-weight:800;letter-spacing:-.01em}
-  .cnote h3 .en{display:block;font-size:11.5px;color:var(--gold);letter-spacing:.02em;margin-top:4px;font-weight:600}
-  .cnote p{margin:0 0 10px;font-size:14.5px;color:#bdb8ae;line-height:1.82}
+  .course-notes{display:grid;gap:12px;margin-top:28px}
+  .cnote{
+    position:relative;overflow:hidden;background:var(--card);
+    border:1px solid var(--line-soft);border-radius:var(--radius);padding:20px 20px 20px 22px;
+  }
+  .cnote::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--gold)}
+  .cnote:nth-child(1)::before{background:var(--mint)}
+  .cnote:nth-child(2)::before{background:var(--rose)}
+  .cnote:nth-child(3)::before{background:var(--amber)}
+  .cnote:nth-child(4)::before{background:var(--blue)}
+  .cnote:nth-child(5)::before{background:#c9a0ff}
+  .cnote h3{margin:0 0 12px;font-size:1.1rem;font-weight:800;letter-spacing:-.02em;line-height:1.35}
+  .cnote:nth-child(1) h3{color:var(--mint)}
+  .cnote:nth-child(2) h3{color:var(--rose)}
+  .cnote:nth-child(3) h3{color:var(--amber)}
+  .cnote:nth-child(4) h3{color:var(--blue)}
+  .cnote:nth-child(5) h3{color:#d3b0ff}
+  .cnote h3 .en{display:block;font-size:12px;color:var(--muted);letter-spacing:.02em;margin-top:5px;font-weight:700}
+  .cnote p{margin:0 0 10px;font-size:15px;color:#c2bdb3;line-height:1.85}
   .cnote p:last-child{margin-bottom:0}
-  .cnote p b{color:var(--gold-soft);font-weight:700}
+  .cnote p b{color:var(--gold-soft);font-weight:800}
+  .cnote p a{font-weight:800;color:var(--coral)}
 
   /* ── 예약 절차 ── */
   .steps{list-style:none;margin:0;padding:0;display:grid;gap:12px;counter-reset:s}
   .step{
-    counter-increment:s;position:relative;padding:20px 20px 20px 62px;
+    counter-increment:s;position:relative;padding:20px 20px 20px 64px;
     background:var(--card);border:1px solid var(--line-soft);border-radius:var(--radius);
   }
   .step::before{
     content:counter(s,decimal-leading-zero);
     position:absolute;left:18px;top:20px;
-    width:30px;height:30px;border-radius:9px;display:grid;place-items:center;
-    font-size:13px;font-weight:800;color:#17130a;
-    background:linear-gradient(140deg,#e7cc92,#bd9851);
+    width:32px;height:32px;border-radius:9px;display:grid;place-items:center;
+    font-size:13.5px;font-weight:800;color:#10201b;
+    background:linear-gradient(140deg,#b6f5de,#5fd3ab);
   }
-  .step h3{margin:0 0 6px;font-size:15.5px;font-weight:700}
-  .step p{margin:0;font-size:14px;color:var(--muted);line-height:1.68}
+  .step:nth-child(2)::before{background:linear-gradient(140deg,#ffe0ab,#f5b456);color:#2a1a05}
+  .step:nth-child(3)::before{background:linear-gradient(140deg,#ffd0d8,#f58a9d);color:#2a0d13}
+  .step h3{margin:0 0 7px;font-size:16.5px;font-weight:800;letter-spacing:-.015em}
+  .step p{margin:0;font-size:14.5px;color:var(--muted);line-height:1.72}
 
   /* ── 이용 안내 리스트 ── */
-  .tips{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:9px}
-  .tips li{position:relative;padding-left:22px;font-size:14.5px;color:#bdb8ae;line-height:1.78}
-  .tips li::before{content:"";position:absolute;left:6px;top:.72em;width:6px;height:6px;border-radius:50%;background:var(--gold)}
+  .tips{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:10px}
+  .tips li{position:relative;padding-left:24px;font-size:15px;color:#c2bdb3;line-height:1.8}
+  .tips li::before{content:"";position:absolute;left:6px;top:.7em;width:7px;height:7px;border-radius:50%;background:var(--mint)}
+  .tips li:nth-child(2n)::before{background:var(--amber)}
+  .tips li:nth-child(3n)::before{background:var(--blue)}
+  .tips li:nth-child(5n)::before{background:var(--rose)}
+  .tips li b{color:var(--gold-soft);font-weight:800}
 
   /* ── 지역 ── */
   .region-grid{display:grid;gap:14px;grid-template-columns:1fr}
   .region{
     background:var(--card);border:1px solid var(--line-soft);border-radius:var(--radius);padding:22px;
   }
-  .region h3{margin:0 0 4px;font-size:1.05rem;font-weight:800;display:flex;align-items:center;gap:9px}
-  .region h3 .dot{width:7px;height:7px;border-radius:50%;background:var(--gold);flex:0 0 7px}
-  .region .sub{margin:0 0 14px;font-size:13px;color:var(--muted)}
-  .region .sub.plain{margin-bottom:0}
+  .region h3{margin:0 0 4px;font-size:1.16rem;font-weight:800;display:flex;align-items:center;gap:9px;letter-spacing:-.02em}
+  .region h3 .dot{width:9px;height:9px;border-radius:50%;background:var(--gold);flex:0 0 9px}
+  .r-jinju h3{color:var(--mint)}
+  .r-jinju h3 .dot{background:var(--mint);box-shadow:0 0 0 4px rgba(126,231,192,.16)}
+  .r-sacheon h3{color:var(--blue)}
+  .r-sacheon h3 .dot{background:var(--blue);box-shadow:0 0 0 4px rgba(155,193,255,.16)}
+  .r-gyeongnam h3{color:var(--amber)}
+  .r-gyeongnam h3 .dot{background:var(--amber);box-shadow:0 0 0 4px rgba(255,194,102,.16)}
+  .region .sub{margin:0 0 14px;font-size:13.5px;color:var(--muted)}
+  .region .sub.plain{margin-bottom:0;line-height:1.8}
   .chips{display:flex;flex-wrap:wrap;gap:7px;margin:0;padding:0;list-style:none}
   .chips li{
-    font-size:13px;color:#ddd8cd;background:rgba(255,255,255,.045);
+    font-size:13.5px;font-weight:600;color:#ddd8cd;background:rgba(255,255,255,.045);
     border:1px solid var(--line-soft);border-radius:999px;padding:6px 12px;
   }
-  .chips li.more{border-color:var(--line);color:var(--gold-soft);background:rgba(212,175,106,.08)}
+  .r-jinju .chips li{border-color:rgba(126,231,192,.22);color:#cdeee2}
+  .r-sacheon .chips li{border-color:rgba(155,193,255,.22);color:#d5e2ff}
+  .r-gyeongnam .chips li{border-color:rgba(255,194,102,.22);color:#ffe6c2}
+  .chips li.more{border-color:var(--line);color:var(--gold-soft);background:rgba(212,175,106,.09);font-weight:800}
 
   /* ── 동네별 안내 ── */
   .area-list{display:grid;gap:10px;margin-top:20px}
-  .area-item{background:var(--card);border:1px solid var(--line-soft);border-radius:14px;padding:18px}
-  .area-item h3{margin:0 0 8px;font-size:15.5px;font-weight:800;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-  .area-item h3 .tag{
-    font-size:10.5px;font-weight:700;letter-spacing:.04em;color:var(--gold-soft);
-    background:rgba(212,175,106,.10);border:1px solid var(--line);border-radius:999px;padding:2px 8px;
+  .area-item{
+    position:relative;background:var(--card);border:1px solid var(--line-soft);
+    border-radius:14px;padding:18px 18px 18px 20px;
   }
-  .area-item p{margin:0;font-size:14.5px;color:#b6b1a7;line-height:1.82}
+  .area-item::before{content:"";position:absolute;left:0;top:14px;bottom:14px;width:3px;border-radius:3px;background:var(--mint);opacity:.7}
+  .area-item:nth-child(3n+2)::before{background:var(--amber)}
+  .area-item:nth-child(3n)::before{background:var(--blue)}
+  .area-item h3{margin:0 0 9px;font-size:17px;font-weight:800;display:flex;align-items:center;gap:8px;flex-wrap:wrap;letter-spacing:-.02em;color:var(--text)}
+  .area-item h3 .tag{
+    font-size:11px;font-weight:800;letter-spacing:.02em;color:var(--mint);
+    background:rgba(126,231,192,.12);border:1px solid rgba(126,231,192,.3);
+    border-radius:999px;padding:3px 9px;
+  }
+  .area-item:nth-child(3n+2) h3 .tag{color:var(--amber);background:rgba(255,194,102,.12);border-color:rgba(255,194,102,.3)}
+  .area-item:nth-child(3n) h3 .tag{color:var(--blue);background:rgba(155,193,255,.12);border-color:rgba(155,193,255,.3)}
+  .area-item p{margin:0;font-size:14.8px;color:#b9b4aa;line-height:1.85}
+  .area-item p strong{color:var(--gold-soft);font-weight:800}
 
   /* ── FAQ ── */
   .faq{display:grid;gap:10px}
@@ -313,70 +422,77 @@
     background:var(--card);border:1px solid var(--line-soft);border-radius:14px;
     padding:2px 18px;
   }
-  .faq details[open]{border-color:var(--line)}
+  .faq details[open]{border-color:rgba(255,154,176,.32);background:linear-gradient(180deg,rgba(255,154,176,.05),var(--card))}
   .faq summary{
-    cursor:pointer;list-style:none;padding:16px 0;font-weight:700;font-size:15px;
+    cursor:pointer;list-style:none;padding:17px 0;font-weight:800;font-size:15.5px;
     display:flex;align-items:flex-start;gap:10px;line-height:1.5;
   }
   .faq summary::-webkit-details-marker{display:none}
   .faq summary::before{
-    content:"Q";flex:0 0 20px;color:var(--gold);font-weight:800;font-size:14px;line-height:1.6;
+    content:"Q";flex:0 0 20px;color:var(--rose);font-weight:800;font-size:15px;line-height:1.6;
   }
   .faq summary::after{
-    content:"+";margin-left:auto;color:var(--gold);font-weight:700;font-size:18px;line-height:1.2;
+    content:"+";margin-left:auto;color:var(--mint);font-weight:700;font-size:19px;line-height:1.2;
   }
-  .faq details[open] summary::after{content:"–"}
+  .faq details[open] summary::after{content:"–";color:var(--rose)}
   .faq .a{
-    margin:0 0 16px;padding:0 0 0 30px;font-size:14.5px;color:#cbc6bc;line-height:1.8;
+    margin:0 0 17px;padding:0 0 0 30px;font-size:15px;color:#cdc8be;line-height:1.85;
   }
-  .faq .a a{color:var(--gold-soft);border-bottom:1px solid var(--line);text-decoration:none}
-  .faq .a .tel{font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums}
+  .faq .a a{color:var(--coral);border-bottom:1px solid rgba(255,143,158,.4);text-decoration:none;font-weight:700}
+  .faq .a .tel{font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--coral)}
 
   /* ── 마무리 CTA ── */
   .final{
     background:
-      radial-gradient(700px 300px at 50% 0%,rgba(212,175,106,.16),transparent 70%),
-      linear-gradient(180deg,#16171d,#101116);
+      radial-gradient(700px 300px at 50% 0%,rgba(255,143,158,.18),transparent 70%),
+      radial-gradient(500px 240px at 15% 100%,rgba(126,231,192,.12),transparent 70%),
+      linear-gradient(180deg,#17181e,#101116);
     border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft);
     text-align:center;
   }
-  .final h2{margin:0 0 10px;font-size:clamp(1.28rem,4.6vw,1.85rem);font-weight:800;letter-spacing:-.03em}
-  .final p{margin:0 auto 22px;max-width:56ch;color:var(--muted);font-size:14.5px}
+  .final h2{margin:0 0 10px;font-size:clamp(1.45rem,5.4vw,2.1rem);font-weight:800;letter-spacing:-.035em}
+  .final p{margin:0 auto 18px;max-width:56ch;color:var(--muted);font-size:15px}
   .final .cta-row{justify-content:center}
-  .final .num{font-size:1.05rem}
-  .final .big-tel{display:block;margin:0 0 6px;font-size:clamp(1.5rem,6.6vw,2.1rem);font-weight:800;color:var(--text);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
-  .final .big-tel:hover{text-decoration:none;color:var(--gold-soft)}
+  .final .num{font-size:1.06rem}
+  .final .big-tel{
+    display:inline-block;margin:0 0 14px;
+    font-size:clamp(1.85rem,8.4vw,2.6rem);font-weight:800;line-height:1.15;
+    font-variant-numeric:tabular-nums;letter-spacing:-.03em;
+    background:linear-gradient(100deg,#ffe2b8,#ff9ab0 60%,#ff7f92);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .final .big-tel:hover{text-decoration:none;filter:brightness(1.12)}
 
   /* ── 푸터 ── */
-  footer{padding:32px 0 28px;color:var(--muted);font-size:13px}
+  footer{padding:32px 0 28px;color:var(--muted);font-size:13.5px}
   .foot-top{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;align-items:flex-start;margin-bottom:18px}
-  .foot-brand{font-weight:800;color:var(--text);font-size:15.5px;letter-spacing:-.01em}
-  .foot-brand span{display:block;font-weight:400;color:var(--muted);font-size:12px;margin-top:4px;letter-spacing:0}
-  .foot-info{display:grid;gap:6px;margin:0;padding:0;list-style:none}
+  .foot-brand{font-weight:800;color:var(--text);font-size:16px;letter-spacing:-.02em}
+  .foot-brand span{display:block;font-weight:600;color:var(--mint);font-size:12.5px;margin-top:5px;letter-spacing:0}
+  .foot-info{display:grid;gap:7px;margin:0;padding:0;list-style:none}
   .foot-info li{display:flex;gap:8px;flex-wrap:wrap}
-  .foot-info .k{min-width:66px;color:#8f8a80}
+  .foot-info .k{min-width:70px;color:#8f8a80;font-weight:700}
   .foot-info a{color:var(--gold-soft)}
-  .foot-tel{font-weight:800;font-size:15px;font-variant-numeric:tabular-nums;color:var(--gold-soft)}
-  .foot-bottom{padding-top:16px;border-top:1px solid var(--line-soft);font-size:12px;color:#7d7870;line-height:1.7}
+  .foot-tel{font-weight:800;font-size:17px;font-variant-numeric:tabular-nums;color:var(--coral)}
+  .foot-bottom{padding-top:16px;border-top:1px solid var(--line-soft);font-size:12.5px;color:#7d7870;line-height:1.75}
 
   /* ── 하단 고정 문의 바 ── */
   .bottom-bar{
     position:fixed;left:0;right:0;bottom:0;z-index:60;
     display:grid;grid-template-columns:1fr 1fr;gap:10px;
     padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));
-    background:rgba(13,13,16,.95);
+    background:rgba(13,13,16,.96);
     backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
-    border-top:1px solid var(--line);
+    border-top:1px solid rgba(255,143,158,.28);
   }
   .bar-btn{
     display:flex;align-items:center;justify-content:center;gap:8px;
-    min-height:52px;border-radius:13px;font-weight:800;font-size:15px;
+    min-height:52px;border-radius:13px;font-weight:800;font-size:15.5px;
     letter-spacing:-.01em;
   }
   .bar-btn:hover{text-decoration:none}
-  .bar-call{background:linear-gradient(140deg,#efd7a3,#cfa963);color:#17130a}
-  .bar-sms{background:rgba(255,255,255,.06);color:var(--text);border:1px solid var(--line)}
-  .bar-btn small{display:block;font-size:10.5px;font-weight:600;opacity:.75;letter-spacing:.02em;font-variant-numeric:tabular-nums}
+  .bar-call{background:linear-gradient(140deg,#ffd9a8,#f2a2ab 62%,#df6d86);color:#211009}
+  .bar-sms{background:rgba(126,231,192,.08);color:var(--mint);border:1px solid rgba(126,231,192,.36)}
+  .bar-btn small{display:block;font-size:10.5px;font-weight:700;opacity:.8;letter-spacing:.02em;font-variant-numeric:tabular-nums}
   .bar-btn .lbl{display:flex;flex-direction:column;line-height:1.25;text-align:left}
 
   /* ── 데스크톱 ── */
@@ -384,11 +500,11 @@
     body{padding-bottom:0}
     .bottom-bar{display:none}
     .hdr-nav{display:flex}
-    .hdr-in{min-height:68px}
-    .brand-name{font-size:16px}
-    .brand-sub{font-size:11.5px}
-    .hero{padding:72px 0 64px}
-    section{padding:70px 0}
+    .hdr-in{min-height:70px}
+    .brand-name{font-size:16.5px}
+    .brand-sub{font-size:12px}
+    .hero{padding:74px 0 66px}
+    section{padding:72px 0}
     .contact-in{flex-direction:row;align-items:center;justify-content:space-between}
     .features{grid-template-columns:repeat(2,1fr);gap:14px}
     .progs{grid-template-columns:repeat(2,1fr);gap:16px}
@@ -401,6 +517,7 @@
     .features{grid-template-columns:repeat(4,1fr)}
     .progs{grid-template-columns:repeat(3,1fr)}
     .region-grid{grid-template-columns:repeat(3,1fr)}
+    .prose p{font-size:16px}
   }
   /* 아주 작은 화면(320~379px)에서 상단 바 넘침 방지 */
   @media (max-width:379px){
@@ -409,14 +526,17 @@
     .hdr-call{font-size:13px;padding:8px 12px}
     .hdr-call .tel-num{display:none}
     .hdr-call .tel-lbl{display:inline}
-    .bar-btn{font-size:14px}
-    .prose p{font-size:14.5px}
+    .bar-btn{font-size:14.5px}
+    .prose p{font-size:15px}
+    .contact-tel{font-size:1.60rem}
+    .prog h3{font-size:1.24rem}
+    .prow .p{font-size:17px}
   }
   @media (prefers-reduced-motion:reduce){
     html{scroll-behavior:auto}
     *{transition:none!important;animation:none!important}
   }
-  :focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+  :focus-visible{outline:2px solid var(--mint);outline-offset:3px;border-radius:6px}
 </style>
 </head>
 <body>
@@ -496,7 +616,7 @@
   <section id="why" aria-labelledby="why-title">
     <div class="wrap">
       <div class="sec-head">
-        <span class="sec-label">WHY US</span>
+        <span class="sec-label label-mint">WHY US</span>
         <h2 id="why-title">진주 출장안마, 이곳을 찾는 이유</h2>
         <p>늦은 시간에도, 갑작스러운 일정에도 연락 한 통이면 됩니다. 진주와 사천을 오가며 쌓은 배정 경험으로 가장 가까운 곳에서 빠르게 도와드립니다.</p>
       </div>
@@ -529,7 +649,7 @@
   <section id="intro" aria-labelledby="intro-title">
     <div class="wrap">
       <div class="sec-head">
-        <span class="sec-label">ABOUT</span>
+        <span class="sec-label label-rose">ABOUT</span>
         <h2 id="intro-title">진주 출장마사지 홈타이를 소개합니다</h2>
         <p>진주와 사천에서 홈타이·출장마사지를 찾으실 때 가장 먼저 확인하시는 것들을 한 페이지에 정리했습니다.</p>
       </div>
@@ -538,28 +658,28 @@
           <strong>진주 출장마사지 홈타이</strong>는 진주 전지역과 사천 전지역, 그리고 진주·사천 인근 경남 지역을
           방문하는 출장마사지·홈타이 안내를 맡고 있습니다. 매장에 오셔서 관리를 받는 방식이 아니라,
           계신 곳으로 직접 찾아가 관리를 진행하는 방식이라 이동 시간을 아낄 수 있고 원하시는 시간대에 맞춰
-          예약하실 수 있습니다. 운영 시간은 <strong>24시간 연중무휴</strong>이며, 예약과 상담은 전화
+          예약하실 수 있습니다. 운영 시간은 <strong class="hl-mint">24시간 연중무휴</strong>이며, 예약과 상담은 전화
           <span class="tel">010-6577-3338</span> 또는 문자로 받고 있습니다.
         </p>
         <p>
           진주는 시내권과 신도시권, 그리고 외곽 지역의 거리가 꽤 떨어져 있는 편입니다. 상대동·평거동·신안동처럼
           시내 중심에 가까운 지역과 충무공동(진주혁신도시)처럼 새로 조성된 지역, 가좌동·칠암동처럼 학교와 병원이
           모여 있는 지역, 호탄동·정촌면·문산읍처럼 외곽에 해당하는 지역은 이동 경로가 서로 다릅니다. 그래서
-          <strong>진주 출장안마</strong>와 <strong>진주 홈타이</strong>를 찾으실 때는 지역을 먼저 알려주시는 것이
+          <strong class="hl-mint">진주 출장안마</strong>과 <strong class="hl-blue">진주 홈타이</strong>를 찾으실 때는 지역을 먼저 알려주시는 것이
           가장 빠릅니다. 지역과 시간을 알려주시면 그 시점에 가장 가까운 곳에서 가능한 시간과 도착 예정 시간을
           안내해 드립니다.
         </p>
         <p>
-          코스는 <strong>타이 마사지</strong>, <strong>아로마 마사지</strong>, <strong>크림 마사지</strong>와 두 가지
+          코스는 <strong class="hl-amber">타이 마사지</strong>, <strong class="hl-rose">아로마 마사지</strong>, <strong class="hl-blue">크림 마사지</strong>와 두 가지
           관리를 함께 받는 <strong>이벤트 코스</strong>, 다리와 발을 집중적으로 관리하는
           <strong>하체 집중 케어</strong>로 구성되어 있습니다. 몸이 뻣뻣하고 유연성이 아쉬운 날에는 타이를,
           부드러운 오일 관리로 긴장을 풀고 싶은 날에는 아로마나 크림을, 오래 서서 일했거나 많이 걸은 날에는
           하체 집중 케어를 권해 드리는 편입니다. 부드러운 오일 관리를 찾으시는 분들이 흔히
-          <strong>진주 스웨디시</strong>·<strong>진주 아로마</strong>로 문의하시는데, 두 가지 모두
+          <strong class="hl-mint">진주 스웨디시</strong>·<strong class="hl-rose">진주 아로마</strong>로 문의하시는데, 두 가지 모두
           아로마·크림 코스 안에서 시간과 강도를 조절해 진행합니다.
         </p>
         <p>
-          <strong>진주 24시 출장</strong>으로 문의하시는 경우가 많은데, 늦은 시간이나 이른 새벽은 그 시간대의
+          <strong class="hl-coral">진주 24시 출장</strong>으로 문의하시는 경우가 많은데, 늦은 시간이나 이른 새벽은 그 시간대의
           배정 상황에 따라 가능 여부가 달라집니다. 사이트에 적힌 금액은 코스와 시간을 기준으로 한 기본 금액이며,
           방문 지역이나 시간대에 따라 달라지는 안내는 예약하실 때 정확히 알려 드립니다. 가격을 미리 알고
           예약하고 싶으시다면 전화 <span class="tel">010-6577-3338</span>로 지역·시간·코스를 말씀해 주세요.
@@ -577,13 +697,13 @@
   <section id="price" aria-labelledby="price-title">
     <div class="wrap">
       <div class="sec-head">
-        <span class="sec-label">COURSE &amp; PRICE</span>
+        <span class="sec-label label-amber">COURSE &amp; PRICE</span>
         <h2 id="price-title">코스 안내 및 가격표</h2>
         <p>아래 금액이 기본 코스·시간 기준 금액입니다. 원하시는 코스와 시간을 정해 전화·문자로 예약해 주세요.</p>
       </div>
 
       <div class="progs">
-        <article class="prog">
+        <article class="prog prog-thai">
           <span class="kicker">COURSE 01</span>
           <h3>타이 마사지 <span class="en">THAI MASSAGE</span></h3>
           <p class="desc">스트레칭과 압을 함께 더해 몸의 유연함과 컨디션을 정돈하는 관리입니다.</p>
@@ -594,7 +714,7 @@
           <a class="book" href="tel:01065773338">전화 예약 010-6577-3338</a>
         </article>
 
-        <article class="prog">
+        <article class="prog prog-aroma">
           <span class="kicker">COURSE 02</span>
           <h3>아로마 마사지 <span class="en">AROMA MASSAGE</span></h3>
           <p class="desc">따뜻한 오일로 온몸의 긴장을 천천히 풀어 주는 부드러운 관리입니다.</p>
@@ -605,7 +725,7 @@
           <a class="book" href="tel:01065773338">전화 예약 010-6577-3338</a>
         </article>
 
-        <article class="prog">
+        <article class="prog prog-cream">
           <span class="kicker">COURSE 03</span>
           <h3>크림 마사지 <span class="en">CREAM MASSAGE</span></h3>
           <p class="desc">크림의 부드러운 촉감으로 피부 자극을 낮추고 편안함에 집중한 관리입니다.</p>
@@ -616,7 +736,7 @@
           <a class="book" href="tel:01065773338">전화 예약 010-6577-3338</a>
         </article>
 
-        <article class="prog featured">
+        <article class="prog prog-event featured">
           <span class="kicker">COURSE 04 <span class="tag">이벤트</span></span>
           <h3>이벤트 코스 <span class="en">EVENT</span></h3>
           <p class="desc">두 가지 관리를 90분으로 함께 받는 조합 코스입니다.</p>
@@ -627,7 +747,7 @@
           <a class="book" href="tel:01065773338">전화 예약 010-6577-3338</a>
         </article>
 
-        <article class="prog">
+        <article class="prog prog-leg">
           <span class="kicker">COURSE 05</span>
           <h3>하체 집중 케어 <span class="en">LEG CARE</span></h3>
           <p class="desc">오래 서 있거나 많이 걸어 다리와 발이 무거운 날을 위한 하체 집중 관리입니다.</p>
@@ -680,7 +800,7 @@
   <section id="reserve" aria-labelledby="reserve-title">
     <div class="wrap">
       <div class="sec-head">
-        <span class="sec-label">HOW TO BOOK</span>
+        <span class="sec-label label-blue">HOW TO BOOK</span>
         <h2 id="reserve-title">예약은 이렇게 진행됩니다</h2>
         <p>복잡한 절차 없이 전화 한 통으로 끝납니다. 세 단계면 충분합니다.</p>
       </div>
@@ -735,12 +855,12 @@
   <section id="area" aria-labelledby="area-title">
     <div class="wrap">
       <div class="sec-head">
-        <span class="sec-label">SERVICE AREA</span>
+        <span class="sec-label label-mint">SERVICE AREA</span>
         <h2 id="area-title">출장 가능 지역</h2>
         <p>진주 전지역과 사천 전지역, 경남 인근을 방문합니다. 아래에 없는 지역도 연락 주시면 가능 여부를 바로 확인해 드립니다.</p>
       </div>
       <div class="region-grid">
-        <article class="region">
+        <article class="region r-jinju">
           <h3><span class="dot" aria-hidden="true"></span>진주 전지역</h3>
           <p class="sub">진주 시내·신도시·외곽 모두 방문 가능</p>
           <ul class="chips">
@@ -760,7 +880,7 @@
             <li class="more">그 외 진주 전지역</li>
           </ul>
         </article>
-        <article class="region">
+        <article class="region r-sacheon">
           <h3><span class="dot" aria-hidden="true"></span>사천 전지역</h3>
           <p class="sub">사천읍·삼천포 등 사천 전지역 방문 가능</p>
           <ul class="chips">
@@ -775,7 +895,7 @@
             <li class="more">빠른 배정</li>
           </ul>
         </article>
-        <article class="region">
+        <article class="region r-gyeongnam">
           <h3><span class="dot" aria-hidden="true"></span>경남 인근</h3>
           <p class="sub plain">진주·사천 인근 경남 지역도 방문 가능 여부를 확인해 드립니다. 지역과 시간을 알려 주시면 바로 안내해 드립니다.</p>
         </article>
@@ -785,7 +905,7 @@
         <h3>진주 동네별 출장 안내</h3>
         <p>
           진주 전지역을 방문하지만, 동네마다 이동 경로와 걸리는 시간이 다릅니다. 아래 내용은 지역별 특징과
-          함께 <strong>진주 출장마사지</strong>·<strong>진주 홈타이</strong> 예약 시 참고하실 만한 안내입니다.
+          함께 <strong class="hl-mint">진주 출장마사지</strong>·<strong class="hl-blue">진주 홈타이</strong> 예약 시 참고하실 만한 안내입니다.
           찾으시는 지역이 목록에 없더라도 연락 주시면 가능 여부를 확인해 드립니다.
         </p>
       </div>
@@ -845,7 +965,7 @@
         </article>
         <article class="area-item">
           <h3>사천읍 · 벌용동 <span class="tag">사천</span></h3>
-          <p>사천 시내권에 해당하는 지역으로, 진주에서 이동이 비교적 수월합니다. <strong>사천 출장마사지</strong>·<strong>사천 홈타이</strong> 문의는 사천 시내권에서 가장 많으며, 자택·오피스텔 방문 모두 가능합니다.</p>
+          <p>사천 시내권에 해당하는 지역으로, 진주에서 이동이 비교적 수월합니다. <strong class="hl-blue">사천 출장마사지</strong>·<strong class="hl-amber">사천 홈타이</strong> 문의는 사천 시내권에서 가장 많으며, 자택·오피스텔 방문 모두 가능합니다.</p>
         </article>
         <article class="area-item">
           <h3>삼천포 <span class="tag">사천 남부</span></h3>
@@ -856,7 +976,7 @@
       <div class="prose" style="margin-top:26px">
         <p>
           이 밖에도 진주·사천 인근 경남 지역은 지역과 시간을 알려 주시면 방문 가능 여부를 확인해 드립니다.
-          <strong>경남 출장마사지</strong>로 문의하시는 경우에도 진주·사천에서 출발해 이동 가능한 범위인지 먼저
+          <strong class="hl-amber">경남 출장마사지</strong>로 문의하시는 경우에도 진주·사천에서 출발해 이동 가능한 범위인지 먼저
           안내해 드리므로, 지역 이름과 원하시는 시간을 함께 말씀해 주세요.
           예약 문의는 전화 <span class="tel">010-6577-3338</span> 또는 문자로 24시간 받고 있습니다.
         </p>
@@ -873,7 +993,7 @@
   <section id="faq" aria-labelledby="faq-title">
     <div class="wrap">
       <div class="sec-head">
-        <span class="sec-label">FAQ</span>
+        <span class="sec-label label-rose">FAQ</span>
         <h2 id="faq-title">자주 묻는 질문</h2>
         <p>예약 전에 가장 많이 물어보시는 내용을 모았습니다. 여기에 없는 내용은 전화 010-6577-3338로 문의해 주세요.</p>
       </div>
@@ -976,12 +1096,12 @@
 {
   "@context": "https://schema.org",
   "@type": ["LocalBusiness", "HealthAndBeautyBusiness"],
-  "@id": "https://g84149668-sys.github.io/jinju-massage/#business",
+  "@id": "https://g84149668-sys.github.io/Jinju-massage/#business",
   "name": "진주 출장마사지 홈타이",
   "alternateName": "진주 출장마사지 · 홈타이",
   "description": "진주 전지역과 사천 전지역, 경남 인근을 24시간 연중무휴로 방문하는 출장마사지·홈타이입니다. 상대동·충무공동(진주혁신도시)·평거동·신안동·초전동·칠암동·상평동·가좌동·호탄동·하대동·이현동·판문동 등 진주 동네별 방문 안내와 타이·아로마·크림·이벤트 코스·하체 집중 케어를 자택·호텔·오피스텔·원룸에서 제공합니다. 예약 문의 010-6577-3338.",
-  "url": "https://g84149668-sys.github.io/jinju-massage/",
-  "image": "https://g84149668-sys.github.io/jinju-massage/assets/og-image.png",
+  "url": "https://g84149668-sys.github.io/Jinju-massage/",
+  "image": "https://g84149668-sys.github.io/Jinju-massage/assets/og-image.png",
   "telephone": "+82-10-6577-3338",
   "priceRange": "60,000원 ~ 150,000원",
   "currenciesAccepted": "KRW",

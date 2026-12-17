@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://g84149668-sys.github.io/jinju-massage/sitemap.xml
+Sitemap: https://g84149668-sys.github.io/Jinju-massage/sitemap.xml
